@@ -72,5 +72,3 @@ BankAccount.change_bank_name("Lund Bank")
 
 bank1.display_account()
 bank2.display_account()
-    
-
